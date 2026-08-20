@@ -1,5 +1,5 @@
-# wifite2 — Landing Page
-
+# wifite2 — Landing Page 
+#https://faouzi01.netlify.app
 A single-page marketing site for **wifite2**, a Python tool for auditing wireless
 networks. The page presents wifite2's attack methods (WPS Pixie-Dust, WPS PIN,
 PMKID, WPA handshake, WEP), the required tooling, what's new in the rewrite, and
